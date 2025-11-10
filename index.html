@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HybridHive – Hybrid Work, Reimagined</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#5E17EB',
+            accent: '#7C3AED',
+          },
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+        }
+      }
+    }
+  </script>
+
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    .hero-bg {
+      background: linear-gradient(135deg, rgba(94, 23, 235, 0.9), rgba(124, 58, 237, 0.8)),
+                  url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+      position: relative;
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .float-cta {
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(94, 23, 235, 0.15);
+    }
+    .pulse-btn {
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(94, 23, 235, 0.4); }
+      70% { box-shadow: 0 0 0 12px rgba(94, 23, 235, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(94, 23, 235, 0); }
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- HERO SECTION -->
+  <header class="hero-bg min-h-screen flex items-center justify-center text-white relative overflow-hidden">
+    <div class="absolute inset-0 bg-black opacity-20"></div>
+    <div class="container mx-auto px-6 text-center relative z-10" data-aos="fade-up">
+      <h1 class="text-5xl md:text-7xl font-bold mb-4 leading-tight">
+        Hybrid<span class="text-yellow-300">Hive</span>
+      </h1>
+      <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto opacity-90">
+        The <strong>no-code SaaS</strong> that unites remote & in-office teams with real-time collaboration, smart tasks, and analytics.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="https://hybridhive.glide.page" target="_blank"
+           class="bg-white text-primary font-bold py-4 px-8 rounded-full shadow-lg pulse-btn hover:scale-105 transition transform">
+          🚀 Launch Live Demo
+        </a>
+        <a href="#features" class="bg-transparent border-2 border-white text-white font-bold py-4 px-8 rounded-full hover:bg-white hover:text-primary transition">
+          Explore Features
+        </a>
+      </div>
+      <p class="mt-8 text-sm opacity-75">Built in 4 weeks • 100+ beta users • 85% retention</p>
+    </div>
+    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 float-cta">
+      <svg class="w-8 h-8 text-white animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+      </svg>
+    </div>
+  </header>
+
+  <!-- FEATURES -->
+  <section id="features" class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12 text-primary" data-aos="fade-up">Powerful Features</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Feature Cards -->
+        <div class="glass p-6 rounded-2xl card-hover text-center" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl">💬</div>
+          <h3 class="text-xl font-bold mb-2">Live Collaboration</h3>
+          <p class="text-gray-600">Chat, whiteboards, video — all in sync.</p>
+        </div>
+        <div class="glass p-6 rounded-2xl card-hover text-center" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl">📋</div>
+          <h3 class="text-xl font-bold mb-2">Smart Task Boards</h3>
+          <p class="text-gray-600">Kanban, deadlines, auto-reminders.</p>
+        </div>
+        <div class="glass p-6 rounded-2xl card-hover text-center" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl">📂</div>
+          <h3 class="text-xl font-bold mb-2">Resource Hub</h3>
+          <p class="text-gray-600">Docs, notes, policies — one click away.</p>
+        </div>
+        <div class="glass p-6 rounded-2xl card-hover text-center" data-aos="fade-up" data-aos-delay="400">
+          <div class="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl">📊</div>
+          <h3 class="text-xl font-bold mb-2">Analytics Dashboard</h3>
+          <p class="text-gray-600">Track productivity & engagement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="py-16 bg-gray-100">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-10 text-primary" data-aos="fade-up">Built With</h2>
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-6 text-center" data-aos="fade-up" data-aos-delay="100">
+        <div class="p-4 bg-white rounded-xl shadow-sm">Glide</div>
+        <div class="p-4 bg-white rounded-xl shadow-sm">Google Sheets</div>
+        <div class="p-4 bg-white rounded-xl shadow-sm">Figma</div>
+        <div class="p-4 bg-white rounded-xl shadow-sm">Glide Pages</div>
+        <div class="p-4 bg-white rounded-xl shadow-sm">Google Analytics</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MY ROLE -->
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-6 max-w-4xl">
+      <h2 class="text-4xl font-bold text-center mb-12 text-primary" data-aos="fade-up">My Role</h2>
+      <div class="space-y-6 text-lg" data-aos="fade-up" data-aos-delay="100">
+        <div class="flex items-start gap-4">
+          <span class="text-2xl">🎯</span>
+          <p>Defined product vision after interviewing <strong>50+ hybrid workers</strong>.</p>
+        </div>
+        <div class="flex items-start gap-4">
+          <span class="text-2xl">✨</span>
+          <p>Designed UI/UX in Figma — wireframes, flows, iterations.</p>
+        </div>
+        <div class="flex items-start gap-4">
+          <span class="text-2xl">🛠️</span>
+          <p>Built full MVP in <strong>Glide</strong> using drag-and-drop + custom logic.</p>
+        </div>
+        <div class="flex items-start gap-4">
+          <span class="text-2xl">🚀</span>
+          <p>Launched in <strong>4 weeks</strong>, acquired <strong>100+ beta users</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT -->
+  <section class="py-20 bg-gradient-to-r from-primary to-accent text-white">
+    <div class="container mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-10" data-aos="zoom-in">Real Impact</h2>
+      <div class="grid md:grid-cols-3 gap-8 text-2xl font-bold" data-aos="fade-up" data-aos-delay="200">
+        <div>
+          <div class="text-5xl mb-2">85%</div>
+          <p>Beta Retention Rate</p>
+        </div>
+        <div>
+          <div class="text-5xl mb-2">30%</div>
+          <p>Less Communication Overhead</p>
+        </div>
+        <div>
+          <div class="text-5xl mb-2">4 Weeks</div>
+          <p>From Idea to Launch</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 bg-white text-center">
+    <div class="container mx-auto px-6" data-aos="fade-up">
+      <h2 class="text-4xl font-bold mb-6 text-primary">Ready to Try HybridHive?</h2>
+      <a href="https://hybridhive.glide.page" target="_blank"
+         class="inline-block bg-primary text-white font-bold text-xl py-5 px-12 rounded-full shadow-xl hover:scale-110 transition transform pulse-btn">
+        🚀 Start Free Demo Now
+      </a>
+      <p class="mt-6 text-gray-600">No signup • Instant access • Mobile-ready</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="container mx-auto px-6 text-center">
+      <p class="text-xl font-bold mb-2">Mandar Kapse</p>
+      <p class="text-sm opacity-75">Product Manager • No-Code Builder • Pune, India</p>
+      <div class="mt-6 flex justify-center gap-6 text-sm">
+        <a href="https://in.linkedin.com/in/mandarkapse" target="_blank" class="hover:text-primary transition">LinkedIn</a>
+        <a href="https://mandarkapse.framer.website/" target="_blank" class="hover:text-primary transition">Portfolio</a>
+        <a href="https://hybridhive.glide.page" target="_blank" class="hover:text-primary transition">Live App</a>
+      </div>
+      <p class="mt-8 text-xs opacity-50">© 2025 HybridHive. Built with ❤️ and no-code.</p>
+    </div>
+  </footer>
+
+  <!-- Initialize AOS -->
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true,
+      offset: 100
+    });
+  </script>
+</body>
+</html>
